@@ -4,6 +4,8 @@ ignore = [
     "COM812", # Checks for the absence of trailing commas
     "COM819", # Checks for the presence of prohibited trailing commas.
 
+    "CPY001", # Checks for the absence of copyright notices within Python files.
+
     # The following D10* are for undocumented things in a "public module", which scripts count as 
     "D100",
     "D101",
